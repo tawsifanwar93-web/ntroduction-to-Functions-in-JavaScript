@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>activity3</title>
+</head>
+<body>
+    <center>
+        <h1 style="color: blue;">hello</h1>
+        <p> setting a default value</p>
+        <b style="color: red;"><p id="result"></p></b>
+
+        <script>
+            function myFunction(x,y=251) {
+                return  x* y;
+            }
+            document.getElementById("result").innerHTML = myFunction(5);
+        </script>
+    </center>
+    
+</body>
+</html>

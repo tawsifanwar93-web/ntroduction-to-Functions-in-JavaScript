@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>helolo</title>
+</head>
+<body>
+    <p> a function can access variables defined in its function </p>
+    <button type="button" onclick="myFunction()">Click me!!!!!!!</button>
+    <p id="result"></p>
+    <script>
+         var b = 57;
+         function myFunction() {
+            var a = 40;
+            document.getElementById("result").innerHTML = b - a;
+         }
+    </script>
+    
+</body>
+</html>
